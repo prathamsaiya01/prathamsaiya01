@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+<defs><linearGradient id="g" x2="1"><stop stop-color="#17132d"/><stop offset="1" stop-color="#0b0b14"/></linearGradient></defs>
+<rect width="1000" height="220" rx="16" fill="url(#g)" stroke="#6d28d9" stroke-opacity=".65"/>
+<path d="M0 42H1000" stroke="#6d28d9" stroke-opacity=".5"/>
+<circle cx="24" cy="21" r="6" fill="#fb7185"/><circle cx="45" cy="21" r="6" fill="#fbbf24"/><circle cx="66" cy="21" r="6" fill="#34d399"/>
+<text x="92" y="26" fill="#a78bfa" font-family="monospace" font-size="13">pratham@builder:~</text>
+<g font-family="monospace" font-size="17">
+<text x="34" y="82" fill="#c4b5fd">$ whoami</text><text x="160" y="82" fill="#f3f4f6">A developer who turns ideas into products.</text>
+<text x="34" y="119" fill="#c4b5fd">$ focus --current</text><text x="235" y="119" fill="#f3f4f6">AI · full-stack · real-time systems · product engineering</text>
+<text x="34" y="156" fill="#c4b5fd">$ status</text><text x="130" y="156" fill="#34d399">● BUILDING / LEARNING / SHIPPING</text>
+<text x="34" y="193" fill="#a78bfa">▌</text>
+</g>
+</svg>
