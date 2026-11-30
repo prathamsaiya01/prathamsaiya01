@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="assets/cyber-banner.svg" width="100%" alt="Pratham Saiya — Building beyond the ordinary" />
+<img src="assets/cyber-banner.svg" width="100%" alt="Pratham Saiya â€” Building beyond the ordinary" />
 
 <br/>
 
@@ -21,7 +21,7 @@
 
 **I build things that connect people, solve real problems, and push ideas into reality.**
 
-[About](#-system-profile) · [Tech Stack](#-my-tech-stack) · [Projects](#-featured-builds) · [Stats](#-github-telemetry) · [Connect](#-connect)
+[About](#-system-profile) Â· [Tech Stack](#-my-tech-stack) Â· [Projects](#-featured-builds) Â· [Stats](#-github-telemetry) Â· [Connect](#-connect)
 
 </div>
 
@@ -46,7 +46,7 @@ mindset: "Ship. Learn. Improve. Repeat."
 - I enjoy taking an idea from a rough concept to architecture, interface, implementation, and deployment.
 - Always exploring better ways to build reliable, useful software.
 
-<img src="assets/terminal.svg" width="100%" alt="Developer terminal — currently building" />
+<img src="assets/terminal.svg" width="100%" alt="Developer terminal â€” currently building" />
 
 ## `> stack --all`
 
@@ -76,7 +76,7 @@ mindset: "Ship. Learn. Improve. Repeat."
 <tr>
 <td width="50%" valign="top">
 
-### ◈ NOVA
+### â—ˆ NOVA
 **Next Gen Optical Vision Assistant**
 
 An AI + AR fashion experience exploring virtual try-on, wardrobe intelligence, and smarter fashion discovery.
@@ -86,7 +86,7 @@ An AI + AR fashion experience exploring virtual try-on, wardrobe intelligence, a
 </td>
 <td width="50%" valign="top">
 
-### ◈ AuctionCraze
+### â—ˆ AuctionCraze
 **Real-time sports auction platform**
 
 A multiplayer-first auction experience with live room synchronization, franchise workflows, player management, and auction operations.
@@ -98,7 +98,7 @@ A multiplayer-first auction experience with live room synchronization, franchise
 <tr>
 <td width="50%" valign="top">
 
-### ◈ MAHSR Connect
+### â—ˆ MAHSR Connect
 **Passenger experience concept**
 
 A passenger-focused platform concept designed around useful journey features and a smoother travel experience.
@@ -108,7 +108,7 @@ A passenger-focused platform concept designed around useful journey features and
 </td>
 <td width="50%" valign="top">
 
-### ◈ ApnaAdda
+### â—ˆ ApnaAdda
 **Indian PocketParty**
 
 A social party-game concept built around group play, interactive questions, and multiplayer fun.
@@ -120,7 +120,7 @@ A social party-game concept built around group play, interactive questions, and 
 <tr>
 <td width="50%" valign="top">
 
-### ◈ RakhtSetu
+### â—ˆ RakhtSetu
 **Blood donor connection platform**
 
 A project concept focused on helping connect blood donors and recipients more effectively.
@@ -130,7 +130,7 @@ A project concept focused on helping connect blood donors and recipients more ef
 </td>
 <td width="50%" valign="top">
 
-### ◈ CareerMitra
+### â—ˆ CareerMitra
 **Try Before You Choose**
 
 A career exploration concept using simulation-style experiences to help people understand different career paths.
@@ -145,7 +145,7 @@ A career exploration concept using simulation-style experiences to help people u
 
 <div align="center">
 
-**More experiments and builds:** [Browse all repositories →](https://github.com/prathamsaiya01?tab=repositories)
+**More experiments and builds:** [Browse all repositories â†’](https://github.com/prathamsaiya01?tab=repositories)
 
 </div>
 
@@ -168,8 +168,6 @@ A career exploration concept using simulation-style experiences to help people u
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=prathamsaiya01&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub trophies" width="100%" />
-
 </div>
 
 ### Contribution grid
@@ -183,8 +181,6 @@ A career exploration concept using simulation-style experiences to help people u
 ## `> activity --graph`
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prathamsaiya01&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&area_color=312E81&hide_border=true" alt="Contribution activity graph" width="100%" />
 
 </div>
 
@@ -223,3 +219,4 @@ A career exploration concept using simulation-style experiences to help people u
 <img src="assets/footer.svg" width="100%" alt="End of profile" />
 
 </div>
+
